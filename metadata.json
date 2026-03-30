@@ -1,0 +1,9 @@
+{
+  "name": "Copy of SmartParts Enterprise AI Test2025",
+  "description": "고도화된 지능형 첨단부품 제조 운영 플랫폼. 실시간 비전 검수, 음성 기술 지원, 글로벌 시장 인텔리전스, 새로운 기술동향 파악 ",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
